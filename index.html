@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="My Digital CV - Personal Interactive Website berbentuk blog pribadi">
+  <title>Ruang Cerita Nama Anda | My Digital CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Saklar tersembunyi yang dibaca CSS -->
+  <input type="checkbox" id="theme" class="ctl" aria-label="Mode gelap">
+  <input type="checkbox" id="burger" class="ctl" aria-label="Buka menu">
+
+  <div class="site">
+    <div class="progress" aria-hidden="true"></div>
+
+    <!-- NAVBAR -->
+    <header class="nav">
+      <a href="#home" class="logo">Ruang Cerita</a>
+      <nav class="menu" aria-label="Menu utama">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact Me</a>
+      </nav>
+      <label for="theme" class="toggle" title="Ganti tema terang/gelap"></label>
+      <label for="burger" class="burger" title="Menu">☰</label>
+    </header>
+
+    <main>
+      <!-- 1. HOME: sambutan + blog -->
+      <section id="home" class="sec">
+        <div class="intro">
+          <div>
+            <p class="date">Rabu, 2 Desember 2026</p>
+            <h1>Halo, saya Nama Lengkap Anda.</h1>
+            <p class="lead">Ini blog pribadi sekaligus CV digital saya. Saya menulis tentang belajar web, kehidupan kuliah Teknologi Informasi, dan proyek-proyek kecil saya.</p>
+            <div class="btn-row">
+              <a class="btn" href="#tulisan">Baca tulisan terbaru</a>
+              <a class="btn ghost" href="assets/cv.pdf" download>Unduh CV</a>
+            </div>
+          </div>
+          <aside class="author card">
+            <img class="photo" src="assets/foto.jpg" alt="Foto profil Nama Lengkap Anda">
+            <h3>Nama Lengkap Anda</h3>
+            <p>Mahasiswa Teknologi Informasi, Universitas Teuku Umar</p>
+            <p class="small">Meulaboh, Aceh Barat</p>
+          </aside>
+        </div>
+
+        <div class="ticker" aria-hidden="true">
+          <div class="track">
+            <span>Web Developer ✦ Mahasiswa TI ✦ Penulis Blog ✦ Suka Belajar Hal Baru ✦ Universitas Teuku Umar ✦ </span>
+            <span>Web Developer ✦ Mahasiswa TI ✦ Penulis Blog ✦ Suka Belajar Hal Baru ✦ Universitas Teuku Umar ✦ </span>
+          </div>
+        </div>
+
+        <h2 id="tulisan" class="title">Tulisan terbaru</h2>
+        <input type="radio" name="filter" id="f-all" class="ctl" checked>
+        <input type="radio" name="filter" id="f-web" class="ctl">
+        <input type="radio" name="filter" id="f-kuliah" class="ctl">
+        <input type="radio" name="filter" id="f-tips" class="ctl">
+        <div class="pills">
+          <label for="f-all">Semua</label>
+          <label for="f-web">Web</label>
+          <label for="f-kuliah">Kuliah</label>
+          <label for="f-tips">Tips</label>
+        </div>
+        <div class="posts">
+          <article class="post web">
+            <p class="meta">Web ✦ 4 menit baca</p>
+            <h3>Belajar HTML dari Nol: 5 Hal yang Saya Pelajari</h3>
+            <p>Dari tag dasar sampai struktur halaman, ini catatan perjalanan saya mengenal HTML.</p>
+            <div class="post-foot"><a href="#post1">Baca selengkapnya</a><label class="like"><input type="checkbox" class="ctl"><i></i>Suka</label></div>
+          </article>
+          <article class="post kuliah">
+            <p class="meta">Kuliah ✦ 3 menit baca</p>
+            <h3>Catatan Hari Pertama Kuliah Teknologi Informasi</h3>
+            <p>Gugup, bingung, tapi seru. Begini pengalaman pertama saya di kampus.</p>
+            <div class="post-foot"><a href="#post2">Baca selengkapnya</a><label class="like"><input type="checkbox" class="ctl"><i></i>Suka</label></div>
+          </article>
+          <article class="post tips">
+            <p class="meta">Tips ✦ 5 menit baca</p>
+            <h3>Cara Saya Membagi Waktu Antara Tugas dan Organisasi</h3>
+            <p>Tiga kebiasaan sederhana yang membantu saya tetap tenang saat tugas menumpuk.</p>
+            <div class="post-foot"><a href="#post3">Baca selengkapnya</a><label class="like"><input type="checkbox" class="ctl"><i></i>Suka</label></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 2. ABOUT ME -->
+      <section id="about" class="sec">
+        <h2 class="title">About Me</h2>
+        <div class="two">
+          <div class="prose">
+            <p>Saya mahasiswa semester 5 Program Studi Teknologi Informasi. Saya mulai tertarik pada dunia web sejak pertama kali berhasil menampilkan tulisan "Halo Dunia" di browser.</p>
+            <p>Sekarang saya ingin terus belajar membangun aplikasi yang bermanfaat. Saya terbiasa bekerja dalam tim maupun mandiri, dan suka menuliskan apa yang saya pelajari.</p>
+            <blockquote>Belajar sedikit setiap hari lebih baik daripada menunggu waktu yang sempurna.</blockquote>
+          </div>
+          <dl class="facts card">
+            <dt>Nama</dt><dd>Nama Lengkap Anda</dd>
+            <dt>Tempat, tanggal lahir</dt><dd>Meulaboh, 1 Januari 2005</dd>
+            <dt>Alamat</dt><dd>Meulaboh, Aceh Barat</dd>
+            <dt>Email</dt><dd>email@contoh.com</dd>
+            <dt>Hobi</dt><dd>Membaca, menulis, desain</dd>
+          </dl>
+        </div>
+      </section>
+      <!-- 4. SKILLS (lingkaran progres) -->
+      <section id="skills" class="sec">
+        <h2 class="title">Skills</h2>
+        <div class="rings">
+          <div class="skill"><div class="ring" style="--p:90"><b>90%</b></div><p>HTML</p></div>
+          <div class="skill"><div class="ring" style="--p:80"><b>80%</b></div><p>CSS</p></div>
+          <div class="skill"><div class="ring" style="--p:75"><b>75%</b></div><p>Microsoft Office</p></div>
+          <div class="skill"><div class="ring" style="--p:70"><b>70%</b></div><p>Desain Canva</p></div>
+          <div class="skill"><div class="ring" style="--p:85"><b>85%</b></div><p>Komunikasi</p></div>
+        </div>
+      </section>
+
+      <!-- 5. EXPERIENCE & ACHIEVEMENT (tab) -->
+      <section id="experience" class="sec">
+        <h2 class="title">Experience &amp; Achievement</h2>
+        <input type="radio" name="tab" id="t-exp" class="ctl" checked>
+        <input type="radio" name="tab" id="t-ach" class="ctl">
+        <div class="pills">
+          <label for="t-exp">Experience</label>
+          <label for="t-ach">Achievement</label>
+        </div>
+        <div class="panel p-exp">
+          <article class="item"><h3>Anggota Himpunan Mahasiswa TI</h3><small>2024 sampai 2025</small><p>Membantu menyiapkan acara dan dokumentasi kegiatan himpunan.</p></article>
+          <article class="item"><h3>Asisten Praktikum Web</h3><small>2025</small><p>Membimbing teman sekelas dalam praktikum HTML dan CSS.</p></article>
+        </div>
+        <div class="panel p-ach">
+          <article class="item"><h3>Juara 2 Lomba Desain Web</h3><small>2025</small><p>Tingkat fakultas, Universitas Teuku Umar.</p></article>
+          <article class="item"><h3>Sertifikat Dasar Pemrograman Web</h3><small>2024</small><p>Diselesaikan secara daring.</p></article>
+        </div>
+      </section>
+
+      <!-- 7. CONTACT ME -->
+      <section id="contact" class="sec">
+        <h2 class="title">Contact Me</h2>
+        <div class="two">
+          <div class="prose">
+            <p>Ada pertanyaan, saran untuk tulisan saya, atau tawaran kerja sama? Kirim pesan lewat formulir atau hubungi saya langsung.</p>
+            <p><b>Email</b><br>email@contoh.com</p>
+            <p><b>WhatsApp</b><br>0812-3456-7890</p>
+            <p><a href="https://github.com/username" target="_blank" rel="noopener">GitHub</a> dan <a href="https://linkedin.com/in/username" target="_blank" rel="noopener">LinkedIn</a></p>
+          </div>
+          <form class="card" action="mailto:email@contoh.com" method="post" enctype="text/plain">
+            <label>Nama<input type="text" name="nama" required minlength="3" placeholder="Nama Anda"></label>
+            <label>Email<input type="email" name="email" required placeholder="email@contoh.com"></label>
+            <label>Pesan<textarea name="pesan" rows="4" required minlength="10" placeholder="Tulis pesan (minimal 10 karakter)"></textarea></label>
+            <button type="submit" class="btn">Kirim pesan</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>© 2026 Yudi Saputra. My Digital CV, dibuat dengan HTML dan CSS.</footer>
+    <a href="#home" class="top" aria-label="Kembali ke atas">↑</a>
+
+    <!-- PEMBACA TULISAN (popup :target) -->
+    <div class="modal" id="post1"><a href="#tulisan" class="bg" aria-label="Tutup"></a><article class="box read"><a href="#tulisan" class="x">✕</a><p class="meta">Web ✦ 4 menit baca</p><h3>Belajar HTML dari Nol: 5 Hal yang Saya Pelajari</h3><p>Pertama kali membuka file index.html, saya kaget karena hasilnya langsung muncul di browser. Dari situ saya sadar HTML adalah fondasi semua website.</p><p>Lima hal yang saya pelajari: struktur dasar dokumen, heading dan paragraf, tautan dan gambar, daftar dan tabel, serta formulir. Ganti isi bagian ini dengan cerita Anda sendiri.</p></article></div>
+    <div class="modal" id="post2"><a href="#tulisan" class="bg" aria-label="Tutup"></a><article class="box read"><a href="#tulisan" class="x">✕</a><p class="meta">Kuliah ✦ 3 menit baca</p><h3>Catatan Hari Pertama Kuliah Teknologi Informasi</h3><p>Hari pertama penuh perkenalan: dengan dosen, teman baru, dan kampus yang luas. Saya datang lebih awal karena takut tersesat.</p><p>Ternyata semua orang sama gugupnya. Ganti isi bagian ini dengan cerita Anda sendiri.</p></article></div>
+    <div class="modal" id="post3"><a href="#tulisan" class="bg" aria-label="Tutup"></a><article class="box read"><a href="#tulisan" class="x">✕</a><p class="meta">Tips ✦ 5 menit baca</p><h3>Cara Saya Membagi Waktu Antara Tugas dan Organisasi</h3><p>Tiga kebiasaan saya: menulis daftar tugas setiap pagi, mengerjakan yang paling dekat tenggat lebih dulu, dan menyisakan waktu istirahat.</p><p>Ganti isi bagian ini dengan tips Anda sendiri.</p></article></div>
+
+</body>
+</html>
