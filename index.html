@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="My Digital CV - Personal Interactive Website berbentuk blog pribadi">
-  <title>Ruang Cerita Nama Anda | My Digital CV</title>
+  <title>Ruang Cerita Yudi Saputra | My Digital CV</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
@@ -23,8 +23,11 @@
       <nav class="menu" aria-label="Menu utama">
         <a href="#home">Home</a>
         <a href="#about">About Me</a>
+        <a href="#education">Education</a>
         <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#portfolio">Portfolio</a>
         <a href="#contact">Contact Me</a>
       </nav>
       <label for="theme" class="toggle" title="Ganti tema terang/gelap"></label>
@@ -37,16 +40,16 @@
         <div class="intro">
           <div>
             <p class="date">Rabu, 2 Desember 2026</p>
-            <h1>Halo, saya Nama Lengkap Anda.</h1>
-            <p class="lead">Ini blog pribadi sekaligus CV digital saya. Saya menulis tentang belajar web, kehidupan kuliah Teknologi Informasi, dan proyek-proyek kecil saya.</p>
+            <h1>Halo, saya Yudi Saputra.</h1>
+            <p class="lead">Ini blog pribadi sekaligus CV digital saya. Saya seorang programmer yang fokus pada pengembangan dan uji coba aplikasi, dan menulis tentang belajar web serta kehidupan kuliah TI.</p>
             <div class="btn-row">
               <a class="btn" href="#tulisan">Baca tulisan terbaru</a>
               <a class="btn ghost" href="assets/cv.pdf" download>Unduh CV</a>
             </div>
           </div>
           <aside class="author card">
-            <img class="photo" src="assets/foto.jpg" alt="Foto profil Nama Lengkap Anda">
-            <h3>Nama Lengkap Anda</h3>
+            <img class="photo" src="assets/foto.jpg" alt="Foto profil Yudi Saputra">
+            <h3>Yudi Saputra</h3>
             <p>Mahasiswa Teknologi Informasi, Universitas Teuku Umar</p>
             <p class="small">Meulaboh, Aceh Barat</p>
           </aside>
@@ -54,8 +57,8 @@
 
         <div class="ticker" aria-hidden="true">
           <div class="track">
-            <span>Web Developer ✦ Mahasiswa TI ✦ Penulis Blog ✦ Suka Belajar Hal Baru ✦ Universitas Teuku Umar ✦ </span>
-            <span>Web Developer ✦ Mahasiswa TI ✦ Penulis Blog ✦ Suka Belajar Hal Baru ✦ Universitas Teuku Umar ✦ </span>
+            <span>Programmer ✦ Pengembangan Aplikasi ✦ Uji Coba Perangkat Lunak ✦ Mahasiswa TI ✦ Universitas Teuku Umar ✦ </span>
+            <span>Programmer ✦ Pengembangan Aplikasi ✦ Uji Coba Perangkat Lunak ✦ Mahasiswa TI ✦ Universitas Teuku Umar ✦ </span>
           </div>
         </div>
 
@@ -102,23 +105,41 @@
             <blockquote>Belajar sedikit setiap hari lebih baik daripada menunggu waktu yang sempurna.</blockquote>
           </div>
           <dl class="facts card">
-            <dt>Nama</dt><dd>Nama Lengkap Anda</dd>
+            <dt>Nama</dt><dd>Yudi Saputra</dd>
             <dt>Tempat, tanggal lahir</dt><dd>Meulaboh, 1 Januari 2005</dd>
             <dt>Alamat</dt><dd>Meulaboh, Aceh Barat</dd>
-            <dt>Email</dt><dd>email@contoh.com</dd>
+            <dt>Email</dt><dd>yudi.saputra@email.com</dd>
             <dt>Hobi</dt><dd>Membaca, menulis, desain</dd>
           </dl>
         </div>
       </section>
+
+      <!-- 3. EDUCATION (accordion dengan <details>) -->
+      <section id="education" class="sec">
+        <h2 class="title">Education</h2>
+        <details name="edu" open>
+          <summary><span>S1 Teknologi Informasi, Universitas Teuku Umar</span><small>2023 sampai sekarang</small></summary>
+          <p>Mempelajari pemrograman, basis data, jaringan, dan aplikasi berbasis web. Aktif di himpunan mahasiswa.</p>
+        </details>
+        <details name="edu">
+          <summary><span>SMA/SMK Nama Sekolah</span><small>2020 sampai 2023</small></summary>
+          <p>Jurusan IPA / TKJ. Mulai mengenal komputer dan pemrograman dasar.</p>
+        </details>
+        <details name="edu">
+          <summary><span>SMP Nama Sekolah</span><small>2017 sampai 2020</small></summary>
+          <p>Aceh Barat. Aktif dalam kegiatan pramuka dan lomba karya tulis.</p>
+        </details>
+      </section>
+
       <!-- 4. SKILLS (lingkaran progres) -->
       <section id="skills" class="sec">
         <h2 class="title">Skills</h2>
         <div class="rings">
           <div class="skill"><div class="ring" style="--p:90"><b>90%</b></div><p>HTML</p></div>
           <div class="skill"><div class="ring" style="--p:80"><b>80%</b></div><p>CSS</p></div>
-          <div class="skill"><div class="ring" style="--p:75"><b>75%</b></div><p>Microsoft Office</p></div>
-          <div class="skill"><div class="ring" style="--p:70"><b>70%</b></div><p>Desain Canva</p></div>
-          <div class="skill"><div class="ring" style="--p:85"><b>85%</b></div><p>Komunikasi</p></div>
+          <div class="skill"><div class="ring" style="--p:85"><b>85%</b></div><p>Uji Coba (Testing)</p></div>
+          <div class="skill"><div class="ring" style="--p:80"><b>80%</b></div><p>Pengembangan Aplikasi</p></div>
+          <div class="skill"><div class="ring" style="--p:75"><b>75%</b></div><p>Komunikasi</p></div>
         </div>
       </section>
 
@@ -141,19 +162,57 @@
         </div>
       </section>
 
+      <!-- 6. CERTIFICATES (galeri + perbesar dengan :target) -->
+      <section id="certificates" class="sec">
+        <h2 class="title">Certificates</h2>
+        <p class="hint">Klik sertifikat untuk memperbesar.</p>
+        <div class="certs">
+        <figure class="cert" id="c1">
+          <a href="#c1" class="cert-open" aria-label="Perbesar sertifikat"><img src="assets/sertifikat/sertifikat-1.jpg" alt="Sertifikat Dasar Pemrograman Web" loading="lazy"></a>
+          <figcaption><b>Dasar Pemrograman Web</b><span>Nama Penyelenggara, 2024</span></figcaption>
+          <a href="#certificates" class="bg" aria-label="Tutup"></a>
+          <a href="#certificates" class="x" aria-label="Tutup">✕</a>
+        </figure>
+        <figure class="cert" id="c2">
+          <a href="#c2" class="cert-open" aria-label="Perbesar sertifikat"><img src="assets/sertifikat/sertifikat-2.jpg" alt="Sertifikat Uji Coba Perangkat Lunak" loading="lazy"></a>
+          <figcaption><b>Uji Coba Perangkat Lunak</b><span>Nama Penyelenggara, 2025</span></figcaption>
+          <a href="#certificates" class="bg" aria-label="Tutup"></a>
+          <a href="#certificates" class="x" aria-label="Tutup">✕</a>
+        </figure>
+        <figure class="cert" id="c3">
+          <a href="#c3" class="cert-open" aria-label="Perbesar sertifikat"><img src="assets/sertifikat/sertifikat-3.jpg" alt="Sertifikat Juara 2 Lomba Desain Web" loading="lazy"></a>
+          <figcaption><b>Juara 2 Lomba Desain Web</b><span>Fakultas Teknik UTU, 2025</span></figcaption>
+          <a href="#certificates" class="bg" aria-label="Tutup"></a>
+          <a href="#certificates" class="x" aria-label="Tutup">✕</a>
+        </figure>
+        </div>
+      </section>
+
+      <!-- 6. PORTFOLIO (slider geser + popup) -->
+      <section id="portfolio" class="sec">
+        <h2 class="title">Portfolio</h2>
+        <p class="hint">Geser ke samping, klik karya untuk melihat detail.</p>
+        <div class="slider">
+          <a href="#p1" class="proj"><div class="thumb c1">🛒</div><h3>Website Toko Online</h3><p>Web</p></a>
+          <a href="#p2" class="proj"><div class="thumb c2">🏫</div><h3>Website Sekolah</h3><p>Web</p></a>
+          <a href="#p3" class="proj"><div class="thumb c3">🎨</div><h3>Poster Kegiatan</h3><p>Desain</p></a>
+          <a href="#p4" class="proj"><div class="thumb c4">✏️</div><h3>Logo Himpunan</h3><p>Desain</p></a>
+        </div>
+      </section>
+
       <!-- 7. CONTACT ME -->
       <section id="contact" class="sec">
         <h2 class="title">Contact Me</h2>
         <div class="two">
           <div class="prose">
             <p>Ada pertanyaan, saran untuk tulisan saya, atau tawaran kerja sama? Kirim pesan lewat formulir atau hubungi saya langsung.</p>
-            <p><b>Email</b><br>email@contoh.com</p>
+            <p><b>Email</b><br>yudi.saputra@email.com</p>
             <p><b>WhatsApp</b><br>0812-3456-7890</p>
-            <p><a href="https://github.com/username" target="_blank" rel="noopener">GitHub</a> dan <a href="https://linkedin.com/in/username" target="_blank" rel="noopener">LinkedIn</a></p>
+            <p><a href="https://github.com/yudisaputra" target="_blank" rel="noopener">GitHub</a> dan <a href="https://linkedin.com/in/yudisaputra" target="_blank" rel="noopener">LinkedIn</a></p>
           </div>
-          <form class="card" action="mailto:email@contoh.com" method="post" enctype="text/plain">
+          <form class="card" action="mailto:yudi.saputra@email.com" method="post" enctype="text/plain">
             <label>Nama<input type="text" name="nama" required minlength="3" placeholder="Nama Anda"></label>
-            <label>Email<input type="email" name="email" required placeholder="email@contoh.com"></label>
+            <label>Email<input type="email" name="email" required placeholder="yudi.saputra@email.com"></label>
             <label>Pesan<textarea name="pesan" rows="4" required minlength="10" placeholder="Tulis pesan (minimal 10 karakter)"></textarea></label>
             <button type="submit" class="btn">Kirim pesan</button>
           </form>
@@ -169,5 +228,11 @@
     <div class="modal" id="post2"><a href="#tulisan" class="bg" aria-label="Tutup"></a><article class="box read"><a href="#tulisan" class="x">✕</a><p class="meta">Kuliah ✦ 3 menit baca</p><h3>Catatan Hari Pertama Kuliah Teknologi Informasi</h3><p>Hari pertama penuh perkenalan: dengan dosen, teman baru, dan kampus yang luas. Saya datang lebih awal karena takut tersesat.</p><p>Ternyata semua orang sama gugupnya. Ganti isi bagian ini dengan cerita Anda sendiri.</p></article></div>
     <div class="modal" id="post3"><a href="#tulisan" class="bg" aria-label="Tutup"></a><article class="box read"><a href="#tulisan" class="x">✕</a><p class="meta">Tips ✦ 5 menit baca</p><h3>Cara Saya Membagi Waktu Antara Tugas dan Organisasi</h3><p>Tiga kebiasaan saya: menulis daftar tugas setiap pagi, mengerjakan yang paling dekat tenggat lebih dulu, dan menyisakan waktu istirahat.</p><p>Ganti isi bagian ini dengan tips Anda sendiri.</p></article></div>
 
+    <!-- POPUP PORTFOLIO -->
+    <div class="modal" id="p1"><a href="#portfolio" class="bg" aria-label="Tutup"></a><div class="box card"><a href="#portfolio" class="x">✕</a><h3>Website Toko Online</h3><p>Website toko sederhana dengan daftar produk dan keranjang, dibuat dengan HTML dan CSS.</p></div></div>
+    <div class="modal" id="p2"><a href="#portfolio" class="bg" aria-label="Tutup"></a><div class="box card"><a href="#portfolio" class="x">✕</a><h3>Website Sekolah</h3><p>Profil sekolah dengan halaman berita dan galeri foto.</p></div></div>
+    <div class="modal" id="p3"><a href="#portfolio" class="bg" aria-label="Tutup"></a><div class="box card"><a href="#portfolio" class="x">✕</a><h3>Poster Kegiatan Kampus</h3><p>Poster promosi seminar teknologi di kampus.</p></div></div>
+    <div class="modal" id="p4"><a href="#portfolio" class="bg" aria-label="Tutup"></a><div class="box card"><a href="#portfolio" class="x">✕</a><h3>Logo Himpunan</h3><p>Logo untuk himpunan mahasiswa, dibuat di Canva.</p></div></div>
+  </div>
 </body>
 </html>
