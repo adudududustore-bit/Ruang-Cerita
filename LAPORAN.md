@@ -4,7 +4,7 @@
 **Nama / NIM:** Yudi Saputra / (isi NIM)  |  **Link website:** (isi link Netlify)  |  **Repository:** (isi link GitHub)
 
 ## 1. Pendahuluan
-"My Digital CV" saya buat dalam bentuk **blog pribadi bernama Ruang Cerita**. Selain berisi tulisan, blog ini memuat 7 bagian wajib (Home, About Me, Education, Skills, Experience & Achievement, Portfolio, Contact Me) ditambah bagian Certificates untuk menampilkan sertifikat. Dengan begitu pengunjung mengenal saya lewat cerita, bukan sekadar daftar data. Website dibuat hanya dengan **HTML (struktur)** dan **CSS (tampilan dan interaksi)**.
+"My Digital CV" saya buat dalam bentuk **blog pribadi bernama Ruang Cerita**. Selain berisi tulisan, blog ini memuat 7 bagian wajib (Home, About Me, Education, Skills, Experience & Achievement, Portfolio, Contact Me), dengan sertifikat ditampilkan di bagian Portfolio. Dengan begitu pengunjung mengenal saya lewat cerita, bukan sekadar daftar data. Website dibuat hanya dengan **HTML (struktur)** dan **CSS (tampilan dan interaksi)**.
 
 ## 2. Struktur Folder
 ```
@@ -40,10 +40,10 @@ my-digital-cv/
 | 7 | Accordion pendidikan | Tag HTML `<details>`; CSS mengubah ikon + / − dan menganimasikan isi. |
 | 8 | Lingkaran skill | `conic-gradient` + `@property --p` dianimasikan dengan `@keyframes`. |
 | 9 | Tab Experience/Achievement | Radio button + `:checked`. |
-| 10 | Slider portfolio | `overflow-x:auto` dan `scroll-snap-type:x mandatory`. |
+| 10 | Portfolio gaya CV | Proyek ditulis seperti CV (judul, tahun di kanan, poin-poin, label teknologi) memakai `<article>`, `<ul>`, dan Flexbox. |
 | 11 | Validasi formulir | `required`, `type="email"`, `minlength`; CSS `:valid` / `:invalid`. |
 | 12 | Ticker berjalan dan efek hover | `@keyframes run` menggeser teks; `transition` pada tombol dan kartu. |
-| 13 | Galeri sertifikat | Setiap `<figure>` punya `id`; tautan `href="#c1"` membuat CSS `.cert:target` memperbesar sertifikat satu layar penuh, ditutup dengan tombol ✕ atau klik di luar gambar. |
+| 13 | Perbesar sertifikat | Tiap sertifikat adalah `<figure>` ber-`id`; tautan `href="#c1"` mengaktifkan `.cert:target` sehingga gambar tampil satu layar penuh, ditutup dengan ✕ atau klik di luar gambar. |
 
 ## 5. Penjelasan CSS
 - **CSS variable** menyimpan warna sehingga mode gelap cukup mengganti nilainya.
