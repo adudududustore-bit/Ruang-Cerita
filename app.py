@@ -27,8 +27,9 @@ def b64(path: str) -> str:
 
 
 @st.cache_data
-def img_uri(rel: str) -> str:
-    """Perkecil gambar (maks 1400 px) lalu ubah jadi data URI agar halaman tetap ringan."""
+def img_uri(rel: str, stamp: int) -> str:
+    """Perkecil gambar (maks 1400 px) lalu ubah jadi data URI agar halaman tetap ringan.
+    `stamp` (waktu ubah file) membuat cache otomatis diperbarui saat gambar diganti."""
     im = Image.open(BASE / rel).convert("RGB")
     im.thumbnail((1400, 1400))
     buf = io.BytesIO()
@@ -38,7 +39,8 @@ def img_uri(rel: str) -> str:
 
 def embed(match):
     try:
-        return f'src="{img_uri(match.group(1))}"'
+        rel = match.group(1)
+        return f'src="{img_uri(rel, (BASE / rel).stat().st_mtime_ns)}"'
     except FileNotFoundError:
         return match.group(0)
 
