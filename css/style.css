@@ -162,11 +162,31 @@ input:not(:placeholder-shown):valid,textarea:not(:placeholder-shown):valid{borde
 footer{text-align:center;padding:32px 5vw;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
 .top{position:fixed;right:20px;bottom:20px;z-index:40;width:46px;height:46px;display:grid;place-items:center;text-decoration:none;background:var(--brand);color:var(--on-brand);font-weight:700;border-radius:50%}
 
+/* ===== Sertifikat: galeri + perbesar (:target) ===== */
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.cert{position:relative;padding:12px;background:var(--paper);border:1px solid var(--line);border-radius:20px;transition:transform .2s}
+.cert:hover{transform:translateY(-5px)}
+.cert img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--line);border-radius:12px}
+.cert figcaption{padding:12px 4px 2px}
+.cert figcaption b{display:block}
+.cert figcaption span{color:var(--muted);font-size:.85rem}
+.cert .bg,.cert .x{display:none}
+.cert:target{position:fixed;inset:0;z-index:100;display:grid;place-content:center;justify-items:center;gap:14px;padding:20px;
+  background:rgba(13,20,36,.88);border:0;border-radius:0;transform:none}
+.cert:target .bg{display:block;position:absolute;inset:0}
+.cert:target .cert-open{position:relative;z-index:1;pointer-events:none}
+.cert:target img{width:auto;max-width:min(1000px,92vw);max-height:76vh;aspect-ratio:auto;object-fit:contain;border:0;border-radius:8px}
+.cert:target figcaption{position:relative;z-index:1;text-align:center;color:#fff}
+.cert:target figcaption span{color:#cbd5e8}
+.cert:target .x{display:grid;position:fixed;top:18px;right:18px;z-index:2}
+
 /* ===== 11. Responsif ===== */
-@media (max-width:860px){
+@media (max-width:1080px){
   .burger{display:grid}
   .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:12px 5vw;background:var(--paper);border-bottom:1px solid var(--line)}
   #burger:checked ~ .site .menu{display:flex}                      /* menu hamburger */
+}
+@media (max-width:860px){
   .intro,.two{grid-template-columns:1fr}
   .author{order:-1}
 }

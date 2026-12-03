@@ -1,9 +1,12 @@
 """Streamlit membungkus website HTML + CSS (index.html) agar bisa dipublikasikan di Streamlit Cloud."""
 import base64
+import io
+import re
 from pathlib import Path
 
 import streamlit as st
 import streamlit.components.v1 as components
+from PIL import Image
 
 BASE = Path(__file__).parent
 
@@ -23,12 +26,30 @@ def b64(path: str) -> str:
     return base64.b64encode((BASE / path).read_bytes()).decode()
 
 
+@st.cache_data
+def img_uri(rel: str) -> str:
+    """Perkecil gambar (maks 1400 px) lalu ubah jadi data URI agar halaman tetap ringan."""
+    im = Image.open(BASE / rel).convert("RGB")
+    im.thumbnail((1400, 1400))
+    buf = io.BytesIO()
+    im.save(buf, "JPEG", quality=82, optimize=True)
+    return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
+
+
+def embed(match):
+    try:
+        return f'src="{img_uri(match.group(1))}"'
+    except FileNotFoundError:
+        return match.group(0)
+
+
 html = (BASE / "index.html").read_text(encoding="utf-8")
 css = (BASE / "css" / "style.css").read_text(encoding="utf-8")
 
 # Streamlit menampilkan HTML di dalam iframe, jadi CSS, foto, dan CV harus "ditanam" langsung
 html = html.replace('<link rel="stylesheet" href="css/style.css">', f"<style>{css}</style>")
-html = html.replace("assets/foto.jpg", "data:image/jpeg;base64," + b64("assets/foto.jpg"))
+# Semua gambar di folder assets (foto dan sertifikat) ditanam otomatis
+html = re.sub(r'src="(assets/[^"]+\.(?:jpg|jpeg|png|webp))"', embed, html)
 html = html.replace('href="assets/cv.pdf" download',
                     'href="data:application/pdf;base64,' + b64("assets/cv.pdf") + '" download="CV-Yudi-Saputra.pdf"')
 

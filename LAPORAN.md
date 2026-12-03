@@ -1,10 +1,10 @@
 # LAPORAN UJIAN AKHIR SEMESTER
 **Mata Kuliah:** Aplikasi Berbasis Web | **Prodi:** Teknologi Informasi, Universitas Teuku Umar
 **Dosen:** Ilham Juliwardi, S.Pd., M.Pd.T
-**Nama / NIM:** (isi)  |  **Link website:** (isi link Netlify)  |  **Repository:** (isi link GitHub)
+**Nama / NIM:** Yudi Saputra / (isi NIM)  |  **Link website:** (isi link Netlify)  |  **Repository:** (isi link GitHub)
 
 ## 1. Pendahuluan
-"My Digital CV" saya buat dalam bentuk **blog pribadi bernama Ruang Cerita**. Selain berisi tulisan, blog ini memuat 7 bagian CV (Home, About Me, Education, Skills, Experience & Achievement, Portfolio, Contact Me). Dengan begitu pengunjung mengenal saya lewat cerita, bukan sekadar daftar data. Website dibuat hanya dengan **HTML (struktur)** dan **CSS (tampilan dan interaksi)**.
+"My Digital CV" saya buat dalam bentuk **blog pribadi bernama Ruang Cerita**. Selain berisi tulisan, blog ini memuat 7 bagian wajib (Home, About Me, Education, Skills, Experience & Achievement, Portfolio, Contact Me) ditambah bagian Certificates untuk menampilkan sertifikat. Dengan begitu pengunjung mengenal saya lewat cerita, bukan sekadar daftar data. Website dibuat hanya dengan **HTML (struktur)** dan **CSS (tampilan dan interaksi)**.
 
 ## 2. Struktur Folder
 ```
@@ -22,12 +22,13 @@ my-digital-cv/
 | `<main>` | 7 `<section>` dengan `id` masing-masing |
 | `<article>` | Satu tulisan blog / satu pengalaman |
 | `<aside>` | Kartu penulis di Home |
+| `<figure>` + `<figcaption>` | Satu sertifikat beserta keterangannya |
 | `<details>` + `<summary>` | Accordion pendidikan |
 | `<blockquote>`, `<dl>` | Kutipan dan data diri |
 | `<form>` | Formulir kontak |
 | `<input type="checkbox/radio">` | Saklar tersembunyi yang dibaca CSS |
 
-## 4. Fitur Interaktif (10 fitur, murni HTML + CSS)
+## 4. Fitur Interaktif (13 fitur, murni HTML + CSS)
 | No | Fitur | Cara kerja |
 |---|---|---|
 | 1 | Mode gelap/terang | Checkbox `#theme`; `#theme:checked ~ .site` mengganti variabel warna. |
@@ -42,6 +43,7 @@ my-digital-cv/
 | 10 | Slider portfolio | `overflow-x:auto` dan `scroll-snap-type:x mandatory`. |
 | 11 | Validasi formulir | `required`, `type="email"`, `minlength`; CSS `:valid` / `:invalid`. |
 | 12 | Ticker berjalan dan efek hover | `@keyframes run` menggeser teks; `transition` pada tombol dan kartu. |
+| 13 | Galeri sertifikat | Setiap `<figure>` punya `id`; tautan `href="#c1"` membuat CSS `.cert:target` memperbesar sertifikat satu layar penuh, ditutup dengan tombol ✕ atau klik di luar gambar. |
 
 ## 5. Penjelasan CSS
 - **CSS variable** menyimpan warna sehingga mode gelap cukup mengganti nilainya.
