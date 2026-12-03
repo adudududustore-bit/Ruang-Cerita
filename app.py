@@ -53,6 +53,9 @@ html = re.sub(r'src="(assets/[^"]+\.(?:jpg|jpeg|png|webp))"', embed, html)
 html = html.replace('href="assets/cv.pdf" download',
                     'href="data:application/pdf;base64,' + b64("assets/cv.pdf") + '" download="CV-Yudi-Saputra.pdf"')
 
+# Tautan #anchor di dalam iframe harus tetap di halaman itu sendiri (bukan membuka ulang aplikasi)
+html = html.replace("<head>", '<head>\n  <base href="about:srcdoc">', 1)
+
 # Streamlit versi baru memakai st.iframe, versi lama memakai components.html
 if hasattr(st, "iframe"):
     st.iframe(html, height=1000)
